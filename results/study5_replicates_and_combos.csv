@@ -1,0 +1,41 @@
+section,agent,metric,n,mean,sd,t_stat,p_val
+replicate_n4,Canagliflozin,OXPHOS,4,-0.19373,0.02269,-17.0751,0.000438
+replicate_n4,Canagliflozin,Glycolysis,4,0.02849,0.0137,4.1582,0.025293
+replicate_n4,Canagliflozin,Hypoxia_HIF,4,0.00753,0.01507,1.0,0.391002
+replicate_n4,Canagliflozin,Ribosome,4,0.13231,0.02352,11.249,0.001506
+replicate_n4,Canagliflozin,Dual_Bioenergetic_Drop,4,0.16525,0.02985,11.0706,0.001579
+replicate_n4,Empagliflozin,OXPHOS,4,-0.12775,0.09026,-2.8308,0.066143
+replicate_n4,Empagliflozin,Glycolysis,4,-0.0318,0.02984,-2.1311,0.122878
+replicate_n4,Empagliflozin,Hypoxia_HIF,4,-0.0216,0.04321,-1.0,0.391002
+replicate_n4,Empagliflozin,Ribosome,4,-0.06564,0.00627,-20.9247,0.000239
+replicate_n4,Empagliflozin,Dual_Bioenergetic_Drop,4,0.15955,0.06334,5.0379,0.015077
+replicate_n4,Beta-Hydroxybutyrate,OXPHOS,4,-0.08064,0.03342,-4.8264,0.016953
+replicate_n4,Beta-Hydroxybutyrate,Glycolysis,4,0.04264,0.01624,5.2511,0.013451
+replicate_n4,Beta-Hydroxybutyrate,Hypoxia_HIF,4,0.01409,0.02819,1.0,0.391002
+replicate_n4,Beta-Hydroxybutyrate,Ribosome,4,0.10731,0.05063,4.2389,0.024038
+replicate_n4,Beta-Hydroxybutyrate,Dual_Bioenergetic_Drop,4,0.038,0.03877,1.9603,0.144813
+replicate_n4,Dichloroacetate,OXPHOS,4,-0.13835,0.03471,-7.9711,0.00412
+replicate_n4,Dichloroacetate,Glycolysis,4,0.02824,0.01209,4.6699,0.018541
+replicate_n4,Dichloroacetate,Hypoxia_HIF,4,0.00868,0.01736,1.0,0.391002
+replicate_n4,Dichloroacetate,Ribosome,4,0.18711,0.02657,14.0846,0.000775
+replicate_n4,Dichloroacetate,Dual_Bioenergetic_Drop,4,0.11011,0.04205,5.237,0.01355
+combo_bliss,Canagliflozin + Beta-Hydroxybutyrate,OXPHOS,1,-0.11812,-0.17302,-0.04008,0.09498
+combo_bliss,Canagliflozin + Beta-Hydroxybutyrate,Glycolysis,1,0.01832,0.01746,0.03779,-0.03693
+combo_bliss,Canagliflozin + Beta-Hydroxybutyrate,Hypoxia_HIF,1,0.0,0.0,0.0,0.0
+combo_bliss,Canagliflozin + Beta-Hydroxybutyrate,Ribosome,1,0.15544,0.16305,0.13346,-0.14107
+combo_bliss,Canagliflozin + Beta-Hydroxybutyrate,Dual_Bioenergetic_Drop,1,0.09979,0.15556,0.00229,-0.05806
+combo_bliss,Canagliflozin + Dichloroacetate,OXPHOS,1,-0.16037,-0.17302,-0.14601,0.15866
+combo_bliss,Canagliflozin + Dichloroacetate,Glycolysis,1,0.01712,0.01746,0.02238,-0.02272
+combo_bliss,Canagliflozin + Dichloroacetate,Hypoxia_HIF,1,0.0,0.0,0.0,0.0
+combo_bliss,Canagliflozin + Dichloroacetate,Ribosome,1,0.16392,0.16305,0.20747,-0.2066
+combo_bliss,Canagliflozin + Dichloroacetate,Dual_Bioenergetic_Drop,1,0.14324,0.15556,0.12364,-0.13596
+combo_bliss,Canagliflozin + Rapamycin,OXPHOS,1,-0.20595,-0.17302,-0.15491,0.12198
+combo_bliss,Canagliflozin + Rapamycin,Glycolysis,1,-0.03474,0.01746,-0.04106,-0.01114
+combo_bliss,Canagliflozin + Rapamycin,Hypoxia_HIF,1,0.02827,0.0,0.0,0.02827
+combo_bliss,Canagliflozin + Rapamycin,Ribosome,1,0.0,0.16305,0.0,-0.16305
+combo_bliss,Canagliflozin + Rapamycin,Dual_Bioenergetic_Drop,1,0.24068,0.15556,0.19597,-0.11085
+combo_bliss,Beta-Hydroxybutyrate + Dichloroacetate,OXPHOS,1,-0.09131,-0.04008,-0.14601,0.09478
+combo_bliss,Beta-Hydroxybutyrate + Dichloroacetate,Glycolysis,1,0.0161,0.03779,0.02238,-0.04407
+combo_bliss,Beta-Hydroxybutyrate + Dichloroacetate,Hypoxia_HIF,1,0.0,0.0,0.0,0.0
+combo_bliss,Beta-Hydroxybutyrate + Dichloroacetate,Ribosome,1,0.16069,0.13346,0.20747,-0.18024
+combo_bliss,Beta-Hydroxybutyrate + Dichloroacetate,Dual_Bioenergetic_Drop,1,0.07521,0.00229,0.12364,-0.05072

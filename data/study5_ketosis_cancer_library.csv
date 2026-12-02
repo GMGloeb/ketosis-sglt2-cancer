@@ -1,0 +1,25 @@
+compound_name,mech_class,sub_target,concentration_um,source_origin,canonical_smiles,mw,clogp,tpsa,hbd,hba,rot_bonds,qed,sa_score,n_pains,pains_alerts,brenk_alerts
+Canagliflozin,SGLT2_Inhibitor,SGLT2/ComplexI,10.0,CID:24812758,Cc1ccc([C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc1Cc1ccc(-c2ccc(F)cc2)s1,444.52,2.968,90.15,4,6,5,0.486,3.685,0,None,None
+Dapagliflozin,SGLT2_Inhibitor,SGLT2_Selective,10.0,CID:9887712,CCOc1ccc(Cc2cc([C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)ccc2Cl)cc1,408.88,1.844,99.38,4,6,6,0.582,3.453,0,None,None
+Empagliflozin,SGLT2_Inhibitor,SGLT2_Selective,10.0,CID:11949646,OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O,450.92,1.613,108.61,4,7,6,0.529,3.844,0,None,None
+Ertugliflozin,SGLT2_Inhibitor,SGLT2_Selective,10.0,CID:44814423,CCOc1ccc(Cc2cc([C@]34OC[C@](CO)(O3)[C@@H](O)[C@H](O)[C@H]4O)ccc2Cl)cc1,436.89,1.356,108.61,4,7,6,0.541,4.725,0,None,None
+Sotagliflozin,SGLT2_Inhibitor,Dual_SGLT1_SGLT2,10.0,CID:24831714,CCOc1ccc(Cc2cc([C@@H]3O[C@H](SC)[C@@H](O)[C@H](O)[C@H]3O)ccc2Cl)cc1,424.95,3.173,79.15,3,6,6,0.661,3.694,0,None,None
+Beta-Hydroxybutyrate,Ketone_Ketomimetic,Endogenous_BHB,5000.0,CID:92135,C[C@@H](O)CC(=O)O,104.1,-0.158,57.53,2,2,2,0.512,2.629,0,None,None
+Acetoacetate,Ketone_Ketomimetic,Endogenous_AcAc,5000.0,CID:96,CC(=O)CC(=O)O,102.09,0.05,54.37,1,2,2,0.501,2.25,0,None,beta-keto/anhydride
+Butyrate,Ketone_Ketomimetic,SCFA_HDACi,1000.0,CID:264,CCCC(=O)O,88.11,0.871,37.3,1,1,2,0.543,1.744,0,None,None
+"1,3-Butanediol",Ketone_Ketomimetic,Ketone_Precursor,5000.0,CID:637497,C[C@@H](O)CCO,90.12,-0.25,40.46,2,2,2,0.491,2.931,0,None,None
+Metformin,AMPK_FAO_Ketogenesis,ComplexI_AMPK,1000.0,CID:4091,CN(C)C(=N)N=C(N)N,129.17,-1.244,91.49,3,1,0,0.282,3.206,0,None,imine_1; imine_2
+Phenformin,AMPK_FAO_Ketogenesis,ComplexI_AMPK,10.0,CID:8249,NC(N)=NC(N)=NCCc1ccccc1,205.26,-0.183,102.78,3,1,3,0.471,2.296,0,None,imine_1; imine_2
+AICAR,AMPK_FAO_Ketogenesis,Direct_AMPK,500.0,CID:17513,NC(=O)c1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c1N,258.23,-2.824,156.85,5,7,3,0.391,3.71,0,None,None
+Fenofibrate,AMPK_FAO_Ketogenesis,PPARalpha_FAO,25.0,CID:3339,CC(C)OC(=O)C(C)(C)Oc1ccc(C(=O)c2ccc(Cl)cc2)cc1,360.84,4.68,52.6,0,4,6,0.554,2.039,0,None,None
+Dichloroacetate,AntiWarburg_Flux,PDK1_4_Inhibitor,5000.0,CID:6597,O=C(O)C(Cl)Cl,128.94,0.875,37.3,1,1,1,0.533,2.4,0,None,alkyl_halide
+2-Deoxy-D-glucose,AntiWarburg_Flux,HK2_Glycolysis,2000.0,CID:108223,O=CC[C@@H](O)[C@H](O)[C@H](O)CO,164.16,-2.35,97.99,4,5,5,0.341,3.902,0,None,aldehyde
+Lonidamine,AntiWarburg_Flux,HK2_MCT_Mito,50.0,CID:39562,O=C(O)c1nn(Cc2ccc(Cl)cc2Cl)c2ccccc12,321.16,4.09,55.12,1,2,3,0.79,1.993,0,None,None
+AZD3965,AntiWarburg_Flux,MCT1_Inhibitor,1.0,CID:10369242,Cc1[nH]nc(C(F)(F)F)c1Cc1sc2c(c1C(=O)N1C[C@](C)(O)CO1)c(=O)n(C)c(=O)n2C(C)C,515.51,2.122,122.45,2,7,4,0.549,4.141,0,None,None
+UK-5099,AntiWarburg_Flux,MPC_Inhibitor,10.0,CID:6438504,N#C/C(=C\c1cn(-c2ccccc2)c2ccccc12)C(=O)O,288.31,3.622,66.02,1,2,3,0.591,2.207,0,None,conjugated_nitrile_group; Michael_acceptor_1
+Rapamycin,Fasting_Lipid_EZH2,mTORC1_Fasting,0.1,CID:5284616,CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](O)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C,914.19,6.181,195.43,3,13,6,0.156,7.193,0,None,diketo_group; isolated_alkene
+Telaglenastat,Fasting_Lipid_EZH2,GLS1_Glutaminolysis,1.0,CID:71577426,O=C(Cc1cccc(OC(F)(F)F)c1)Nc1ccc(CCCCc2nnc(NC(=O)Cc3ccccn3)s2)nn1,571.59,4.55,131.88,2,9,12,0.237,2.813,0,None,Aliphatic_long_chain
+Orlistat,Fasting_Lipid_EZH2,FASN_Lipogenesis,10.0,CID:3034010,CCCCCCCCCCC[C@@H](C[C@@H]1OC(=O)[C@H]1CCCCCC)OC(=O)[C@H](CC(C)C)NC=O,495.75,6.882,81.7,1,5,23,0.095,3.931,0,None,aldehyde; Aliphatic_long_chain; four_member_lactones
+Tazemetostat,Fasting_Lipid_EZH2,EZH2_Inhibitor,1.0,CID:66558664,CCN(c1cc(-c2ccc(CN3CCOCC3)cc2)cc(C(=O)NCc2c(C)cc(C)[nH]c2=O)c1C)C1CCOCC1,572.75,4.735,86.9,2,6,9,0.386,2.949,0,None,None
+D-Glucose,Negative_ProWarburg,Glycolytic_Fuel,10000.0,CID:5793,OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O,180.16,-3.221,110.38,5,6,1,0.29,3.595,0,None,None
+DMOG,Negative_ProWarburg,HIF1a_Stabilizer,100.0,CID:560326,COC(=O)CNC(=O)C(=O)OC,175.14,-1.551,81.7,1,5,2,0.406,2.106,0,None,diketo_group

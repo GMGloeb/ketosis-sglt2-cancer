@@ -1,0 +1,23 @@
+{
+  "input_receptor": "data/docking_s5/8HDH_chainA.pdb",
+  "output_pdb": "/Users/garrettgloeb/.gemini/antigravity/scratch/cellgemma-studies/results/docking_s5_sglt2/sglt2_ph74.pdb",
+  "output_pdbqt": "/Users/garrettgloeb/.gemini/antigravity/scratch/cellgemma-studies/results/docking_s5_sglt2/sglt2_ph74.pdbqt",
+  "ph": 7.4,
+  "protonated": true,
+  "backend": "openmm_amber14",
+  "pocket_center": [
+    60.816,
+    60.746,
+    69.909
+  ],
+  "titratable_states": {
+    "ASP": 16,
+    "CYS": 8,
+    "HID": 9,
+    "GLU": 14,
+    "LYS": 9,
+    "CYX": 8
+  },
+  "total_hydrogens": 4594,
+  "polar_hd_donors": 903
+}
